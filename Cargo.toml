@@ -1,0 +1,16 @@
+[package]
+name = "pampy"
+version = "0.3.0"
+edition = "2021"
+authors = ["Claudio Santini <hireclaudio@gmail.com>"]
+description = "The Pattern Matching for Python you always dreamed of - Rust port"
+license = "MIT"
+repository = "https://github.com/santinic/pampy"
+readme = "README.md"
+
+[lib]
+name = "pampy"
+path = "src/lib.rs"
+
+[dependencies]
+regex = "1"
